@@ -100,14 +100,14 @@ def pages(rows):
         near = sib[max(0, i - 4):i] + sib[i + 1:i + 5]  # 같은 카테고리의 앞뒤 4개씩만: 새 단어가 추가돼도 바뀌는 파일이 적음
         url = f"{BASE}w/{s}.html"
         ld = json.dumps({"@context": "https://schema.org", "@type": "DefinedTerm", "name": word, "description": mean, "url": url,
-                         "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "No Cap 영어 슬랭 사전", "url": BASE}}, ensure_ascii=False).replace("</", "<\\/")
+                         "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "노캡사전", "url": BASE}}, ensure_ascii=False).replace("</", "<\\/")
         body = (f'<p class="cat">영어 슬랭 · {esc(cat)}</p>\n<h1><span lang="en">{esc(word)}</span> 뜻</h1>\n<p class="mean">{esc(mean)}</p>\n'
                 f'<h2>예문</h2>\n<p class="bubble rcv" lang="en">{ex_html(ex, word)}</p>\n<p class="bubble snt">{esc(ko)}</p>\n'
                 f'<a class="btn" href="../#{s}">단톡방에서 보기</a>\n<h2>{esc(cat)} 슬랭 더 보기</h2>\n<ul class="list">\n' + "\n".join(li(x) for x in near) + "\n</ul>")
-        out[f"{s}.html"] = page(f"{word} 뜻 | 영어 슬랭 사전 No Cap", f"{word} 뜻: {mean}. 예문: {ex} ({ko})", url, f'<script type="application/ld+json">{ld}</script>', body)
+        out[f"{s}.html"] = page(f"{word} 뜻 | 노캡사전 영어 슬랭", f"{word} 뜻: {mean}. 예문: {ex} ({ko})", url, f'<script type="application/ld+json">{ld}</script>', body)
     body = "<h1>영어 슬랭 전체 목록</h1>\n" + "\n".join(
         f'<h2>{esc(c)} · {len(by_cat[c])}개</h2>\n<ul class="list">\n' + "\n".join(li(x) for x in by_cat[c]) + "\n</ul>" for c in cats)
-    out["index.html"] = page(f"영어 슬랭 전체 목록 {len(rows)}개 | No Cap", f"요즘 영어 슬랭 {len(rows)}개를 카테고리별로 모은 목록. 단어를 누르면 뜻과 예문을 볼 수 있어요.", f"{BASE}w/", "", body)
+    out["index.html"] = page(f"영어 슬랭 전체 목록 {len(rows)}개 | 노캡사전", f"요즘 영어 슬랭 {len(rows)}개를 카테고리별로 모은 목록. 단어를 누르면 뜻과 예문을 볼 수 있어요.", f"{BASE}w/", "", body)
     return out
 
 
