@@ -202,5 +202,15 @@
   ["soft life", "돈·일", "아등바등 안 하는 편하고 여유로운 삶", "I'm done with overtime, I just want a soft life.", "야근 이제 질렸어, 그냥 편하게 살고 싶다."],
   ["buff", "게임", "(캐릭터·무기) 성능 상향 (nerf의 반대)", "They finally gave my main a buff in this patch.", "이번 패치에서 드디어 내 주캐 상향해 줬어."],
   ["quiet luxury", "외모·패션", "로고 없이 은근히 비싼 티 나는 스타일", "Her whole closet is quiet luxury, no logos but everything costs a fortune.", "걔 옷장 전부 조용한 럭셔리야, 로고는 없는데 다 엄청 비싸."],
-  ["wdym", "약어", "무슨 말이야? (what do you mean)", "Wdym you're not coming? You promised!", "안 온다니 무슨 소리야? 약속했잖아!"]
+  ["wdym", "약어", "무슨 말이야? (what do you mean)", "Wdym you're not coming? You promised!", "안 온다니 무슨 소리야? 약속했잖아!"],
+  ["facts", "리액션", "인정, 맞는 말", "\"Monday mornings should be illegal.\" \"Facts.\"", "\"월요일 아침은 불법이어야 돼.\" \"인정.\""],
+  ["no notes", "칭찬", "흠잡을 데 없음, 완벽", "Your outfit today? No notes.", "오늘 네 옷? 흠잡을 데가 없어."],
+  ["menty b", "감정", "멘붕, 멘탈 터짐 (mental breakdown)", "I had a full menty b over my thesis last night.", "어젯밤에 논문 때문에 멘탈 완전 터졌어."],
+  ["bestie", "관계", "절친, 베프 (친근하게 부르는 말로도 씀)", "Bestie, you deserve so much better than him.", "친구야, 넌 걔보다 훨씬 좋은 사람 만나야 돼."],
+  ["shadowban", "SNS", "티 안 나게 계정 노출을 막아 버리는 것", "My views dropped overnight, I think I got shadowbanned.", "하룻밤 사이에 조회수 뚝 떨어졌어, 나 섀도우밴 당한 듯."],
+  ["academic comeback", "일상·학교", "망한 성적 다시 끌어올리기", "I failed the midterm, so it's time for my academic comeback.", "중간고사 망했으니까 이제 성적 역전할 차례야."],
+  ["finance bro", "돈·일", "금융권 다니는 티 팍팍 내는 남자", "He's such a finance bro, he wears a vest and talks about stocks all day.", "걔 완전 금융맨이야, 조끼 입고 하루 종일 주식 얘기만 해."],
+  ["tilted", "게임", "(게임하다) 멘탈 나간, 빡친", "I lost five games in a row and now I'm so tilted.", "5연패 했더니 멘탈 완전 나갔어."],
+  ["cutesy", "외모·패션", "아기자기하게 귀여운", "Her outfit is so cutesy with all those little bows.", "걔 옷 작은 리본 잔뜩 달려서 완전 아기자기해."],
+  ["mb", "약어", "내 잘못, 미안 (my bad)", "Mb, I thought the meeting was tomorrow.", "아 미안, 회의 내일인 줄 알았어."]
 ]
