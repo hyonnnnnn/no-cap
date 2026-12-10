@@ -222,5 +222,15 @@
   ["coffee badging", "돈·일", "출근 도장만 찍고 커피 한잔 하고 사라지기", "I'm just coffee badging today, I'll be home by eleven.", "오늘은 회사에 얼굴만 비추고 올 거라 11시면 집이야."],
   ["bot", "게임", "봇처럼 못하는 사람", "Our jungler is such a bot, he hasn't helped once.", "우리 정글 완전 봇이야, 한 번도 안 도와줘."],
   ["Y2K", "외모·패션", "2000년대 초반 감성 패션", "Her fit is so Y2K with the low-rise jeans and tiny bag.", "걔 로우라이즈 청바지에 미니백까지 완전 Y2K 감성이야."],
-  ["nvm", "약어", "됐어, 신경 쓰지 마 (never mind)", "Nvm, I found my keys in my pocket.", "아 됐어, 열쇠 주머니에 있었어."]
+  ["nvm", "약어", "됐어, 신경 쓰지 마 (never mind)", "Nvm, I found my keys in my pocket.", "아 됐어, 열쇠 주머니에 있었어."],
+  ["let him cook", "리액션", "일단 하게 냅둬, 지켜봐", "Don't interrupt, let him cook.", "끼어들지 말고 일단 하게 냅둬 봐."],
+  ["iconic", "칭찬", "레전드급, 두고두고 회자될 만한", "Her outfit at the awards show was iconic.", "걔 시상식 의상은 진짜 레전드였어."],
+  ["obsessed", "감정", "완전 꽂힌, 푹 빠진", "I'm obsessed with this song, I've had it on repeat all day.", "나 이 노래에 완전 꽂혀서 하루 종일 무한 반복 중이야."],
+  ["breadcrumbing", "관계", "사귈 맘은 없으면서 찔끔찔끔 연락해 어장 관리하기", "He texts me once a week just to keep me interested, it's total breadcrumbing.", "걔 일주일에 한 번씩 톡 보내면서 간만 봐, 완전 어장 관리야."],
+  ["canceled", "SNS", "논란 터져서 손절당한, 나락 간", "That influencer got canceled over her old tweets.", "그 인플루언서 옛날 트윗 때문에 나락 갔어."],
+  ["hot girl walk", "일상·학교", "기분 전환하려고 혼자 씩씩하게 걷는 산책", "I'm going on a hot girl walk to clear my head.", "머리 좀 식힐 겸 혼자 산책하고 올게."],
+  ["rage applying", "돈·일", "회사에 빡쳐서 여기저기 이력서 뿌리기", "My boss ignored me again so I spent my lunch break rage applying.", "팀장이 또 내 말 씹어서 점심시간 내내 홧김에 이력서 뿌렸어."],
+  ["hardstuck", "게임", "아무리 해도 티어가 안 오르는, 제자리인", "I've been hardstuck in gold for three seasons.", "나 세 시즌째 골드에서 못 벗어나고 있어."],
+  ["OOTD", "외모·패션", "오늘의 착장 (outfit of the day)", "Wait, let me take an OOTD pic before we leave.", "잠깐, 나가기 전에 오늘 착장 사진 하나만 찍을게."],
+  ["rn", "약어", "지금, 당장 (right now)", "I can't talk rn, I'm in class.", "나 지금 수업 중이라 통화 못 해."]
 ]
